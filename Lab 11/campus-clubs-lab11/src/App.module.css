@@ -1,0 +1,11 @@
+.page {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}

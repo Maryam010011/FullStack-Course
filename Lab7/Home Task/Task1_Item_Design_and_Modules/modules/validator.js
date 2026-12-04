@@ -1,11 +1,6 @@
 'use strict';
-
-// Request validation for the Lost & Found API.
-// Returns { value } when valid, or { error, status } when invalid.
-
 const STATUSES = ['lost', 'found'];
 
-// Maximum lengths protect the file store from oversized text.
 const LIMITS = {
   title: 100,
   category: 50,
